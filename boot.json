@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "builtAt": "2026-06-08T12:39:07.891Z",
+  "bizId": "ce-shi-shu-ju-yuan",
+  "keyVersion": "v1",
+  "wasmObfuscated": true,
+  "dataPlane": {
+    "contractVersion": "1.0.0",
+    "namespace": "combination",
+    "indexEntry": "index.json",
+    "resolveStrategy": "convention",
+    "resolveConvention": {
+      "pattern": "{testType}/{id}.json"
+    }
+  },
+  "summary": {
+    "totalFiles": 7,
+    "totalSizeBytes": 310067,
+    "prefixes": [
+      "combination/",
+      "dimension/",
+      "generator/",
+      "interactiveStory/",
+      "multiPerson/",
+      "scoring/",
+      "textInput/"
+    ]
+  },
+  "search": {
+    "enabled": true,
+    "tier": 1,
+    "entryCount": 7
+  },
+  "manifest": {
+    "filename": "39ff91bfb87d426859e82f0987d0a992fe593067cf3de96be5905128f12c9891.enc",
+    "algorithm": "aes-256-gcm",
+    "ivBase64": "H45q0LqMs+uAPEw2",
+    "tagBase64": "L0iEcxWosQPY1awfivvAaQ==",
+    "ivLen": 12,
+    "tagLen": 16,
+    "plaintextLen": 2644,
+    "ciphertextLen": 2644
+  },
+  "wasm": {
+    "filename": "061d5634e3f21f2b48c788b32903feb5a8ef68c8c630e310b9a23c0b368763bc.enc",
+    "algorithm": "aes-256-gcm",
+    "ivBase64": "xj+0q0Y20CDr67MI",
+    "tagBase64": "7JF4PoqKef71oBokZNkmaA==",
+    "ivLen": 12,
+    "tagLen": 16,
+    "plaintextLen": 29404,
+    "ciphertextLen": 29404
+  },
+  "anchors": [
+    {
+      "index": 2,
+      "filename": "1ee7086029af38c96669cccca2ba226b74bf858651f9632a7397bb54e818c4da.enc"
+    },
+    {
+      "index": 3,
+      "filename": "e7fb83b5a458aa90837b84b79fff5810f7a0744f05f09946c69defafce78dba3.enc"
+    },
+    {
+      "index": 4,
+      "filename": "23101b14377ca3d38e56b7f28039202078275d4cd1b851c54dc96cb6f5182237.enc"
+    }
+  ]
+}
